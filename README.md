@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Larry Rodriguez (@lrodrz)
 
 I am a Computational Biophysics PhD student at the **University of California, Riverside (UCR)** in **Dr. Giulia Palermo’s Lab**, working at the interface of **molecular simulations, machine learning, and CRISPR gene editing**.  
-My work focuses on building **AI-driven molecular simulation pipelines**, particularly **graph neural networks (GNNs)** and **enhanced sampling tools**, to study **prime editing mechanisms** (initiation, elongation, termination complexes).
+My work focuses on building **AI-driven molecular simulation pipelines**, particularly **graph neural networks (GNNs)** and **enhanced sampling tools**, to study **prime editing mechanisms**. 
 
 ---
 
