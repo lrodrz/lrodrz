@@ -9,7 +9,7 @@
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmFva2lhaXdkOTNseHVhdjBnbHQwbnNud3luNWRvZWFsajViN2V6eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7TKz2eMXx7dn95FS/giphy.gif" alt="DNA"/>
 </p>
 
-<h1 align="center">Hi 👋, I'm Larry Rodriguez (@lrodrz)</h1>
+<h1 align="center">Hi 👋, Welcome to my GitHub Profile!</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=26D0CE&center=true&vCenter=true&width=650&lines=Computational+Biophysics+PhD+%40+UCLA;Graph+Neural+Networks+for+Gene+Editing;Amber+%E2%80%A2+GROMACS+%E2%80%A2+PyTorch+%E2%80%A2+PLUMED;Wrangling+HPC+clusters+%26+enhanced+sampling" alt="Typing SVG" />
