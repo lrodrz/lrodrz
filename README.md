@@ -77,7 +77,18 @@ My work focuses on building **AI-driven molecular simulation pipelines**, partic
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 </p>
 
+---
 
+## 📊 GitHub Stats
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lrodrz&show_icons=true&theme=tokyonight&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lrodrz&layout=compact&theme=tokyonight&langs_count=8&hide=jupyter%20notebook,scss,html,ruby"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lrodrz&theme=tokyonight" alt="streak stats"/>
+
+</p>
 
 ---
 
