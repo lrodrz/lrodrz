@@ -81,14 +81,14 @@ My work focuses on building **AI-driven molecular simulation pipelines**, partic
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lrodrz&show_icons=true&theme=tokyonight&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lrodrz&layout=compact&theme=tokyonight&langs_count=8&hide=jupyter%20notebook,scss,html,ruby"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lrodrz&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=86400"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lrodrz&layout=compact&theme=tokyonight&langs_count=8&hide=jupyter%20notebook,scss,html,ruby&cache_seconds=86400"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lrodrz&theme=tokyonight" alt="streak stats"/>
-
+  <img src="https://github-readme-streak-stats.demolab.com/?user=lrodrz&theme=tokyonight" alt="streak stats"/>
 </p>
+
 
 ---
 
