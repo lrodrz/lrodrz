@@ -80,10 +80,7 @@ My work focuses on building **AI-driven molecular simulation pipelines**, partic
 ---
 
 ## 📊 GitHub Stats
-<p align="center">
-  <img height="180em" src="https://YOUR-PROJECT.vercel.app/api?username=lrodrz&show_icons=true&theme=tokyonight&count_private=true"/>
-  <img height="180em" src="https://YOUR-PROJECT.vercel.app/api/top-langs/?username=lrodrz&layout=compact&theme=tokyonight&langs_count=8&hide=jupyter%20notebook,scss,html,ruby"/>
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=lrodrz&theme=tokyonight" alt="streak stats"/>
